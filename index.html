@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Polityka Prywatności — Krok po Kroku</title>
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background-color: #151A18;
+      color: #F0F1E9;
+      line-height: 1.65;
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 32px 20px;
+    }
+    h1, h2 {
+      color: #A5B99F;
+      font-weight: 600;
+    }
+    h1 {
+      border-bottom: 1px solid #2F3D33;
+      padding-bottom: 12px;
+    }
+    h2 {
+      margin-top: 28px;
+      font-size: 1.15rem;
+    }
+    .card {
+      background-color: #222B26;
+      border: 1px solid #2F3D33;
+      border-radius: 12px;
+      padding: 18px 20px;
+      margin: 20px 0;
+    }
+    a {
+      color: #A5B99F;
+    }
+    .muted {
+      color: #A0AAA2;
+      font-size: 0.92rem;
+    }
+  </style>
+</head>
+<body>
+  <h1>Polityka Prywatności — Krok po Kroku</h1>
+  <p class="muted">
+    Wydawca: <strong>IndigoSwiftStudio</strong> &bull; Aplikacja: <code>pl.kpk.app</code> (v1.0.0) &bull; Ostatnia aktualizacja: 27 listopada 2026 r.
+  </p>
+
+  <div class="card">
+    <strong>Najważniejsza zasada (100% offline):</strong> Aplikacja <strong>Krok po Kroku</strong> działa w pełni lokalnie na Twoim urządzeniu. Nie posiada uprawnienia dostępu do internetu (<code>INTERNET</code>), nie wymaga zakładania konta i nie wysyła żadnych danych osobowych ani treści wpisów na zewnętrzne serwery.
+  </div>
+
+  <h2>1. Administrator i brak gromadzenia danych</h2>
+  <p>
+    Wydawcą aplikacji jest <strong>IndigoSwiftStudio</strong> (<a href="https://github.com/indigoswiftstudio" rel="noopener noreferrer">github.com/indigoswiftstudio</a>). Aplikacja została zaprojektowana zgodnie z zasadą pełnej prywatności (<em>privacy by design</em>). Wydawca nie gromadzi, nie przetwarza i nie ma dostępu do żadnych danych zapisywanych przez użytkownika w aplikacji.
+  </p>
+
+  <h2>2. Dane zapisywane wyłącznie lokalnie na Twoim urządzeniu</h2>
+  <p>
+    Wszystkie treści tworzone przez użytkownika — data rozpoczęcia trzeźwości, wpisy w Liście Wdzięczności, odpowiedzi w Wieczornym Przeglądzie, własne modlitwy, kontakty wsparcia oraz ustawienia motywów i powiadomień — pozostają wyłącznie w pamięci lokalnej urządzenia:
+  </p>
+  <ul>
+    <li>Lokalna baza danych jest szyfrowana przy użyciu <strong>SQLCipher</strong> z kluczem przechowywanym w sprzętowym magazynie <strong>AndroidKeyStore</strong>.</li>
+    <li>Dostęp do Dziennika może być chroniony kodem PIN (PBKDF2-SHA256, 600 000 iteracji) oraz biometrią systemową.</li>
+    <li>Wrażliwe ekrany są chronione flagą <code>FLAG_SECURE</code> (blokada zrzutów ekranu i podglądu w przełączniku aplikacji).</li>
+    <li>Aplikacja blokuje automatyczne kopie zapasowe w chmurze systemu Android (<code>allowBackup="false"</code> oraz reguły wykluczenia w <code>data_extraction_rules.xml</code>).</li>
+  </ul>
+
+  <h2>3. Ręczna kopia zapasowa (.kpkbackup)</h2>
+  <p>
+    Użytkownik może samodzielnie wyeksportować lub zaimportować plik kopii zapasowej (<code>.kpkbackup</code>). Plik jest szyfrowany lokalnie hasłem nadanym przez użytkownika (algorytm <strong>AES-256-GCM</strong> z kluczem wyprowadzonym przez <strong>PBKDF2-SHA256</strong>). Wydawca nie ma dostępu do pliku kopii ani do hasła użytkownika.
+  </p>
+
+  <h2>4. Brak analityki, reklam i usług podmiotów trzecich</h2>
+  <p>
+    Aplikacja nie korzysta z żadnych narzędzi analitycznych, śledzących, reklamowych, bibliotek raportowania błędów ani usług chmurowych.
+  </p>
+
+  <h2>5. Funkcje zewnętrzne inicjowane przez użytkownika</h2>
+  <p>
+    Aplikacja nie posiada uprawnienia dostępu do internetu (<code>INTERNET</code>) ani bezpośredniego wykonywania połączeń (<code>CALL_PHONE</code>). Wyłącznie na wyraźne działanie użytkownika aplikacja może przekazać żądanie do zewnętrznych aplikacji zainstalowanych w systemie:
+  </p>
+  <ul>
+    <li>wykonanie połączenia telefonicznego lub wysłanie wiadomości SMS/WhatsApp do wybranego kontaktu wsparcia,</li>
+    <li>udostępnienie tekstu refleksji lub modlitwy przez systemowe menu udostępniania,</li>
+    <li>otwarcie w zewnętrznej przeglądarce internetowej publicznych spisów mityngów AA lub opcjonalnego formularza kontaktowego (<a href="https://tally.so/r/db9DqV" rel="noopener noreferrer">Tally.so</a>).</li>
+  </ul>
+
+  <h2>6. Niezależność od struktur Wspólnoty AA</h2>
+  <p>
+    <strong>Krok po Kroku</strong> jest niezależnym projektem niekomercyjnym i nie jest powiązana z Biurem Służby Krajowej AA w Polsce (BSK AA) ani Alcoholics Anonymous World Services, Inc. (A.A.W.S.).
+  </p>
+
+  <h2>7. Kontakt z wydawcą</h2>
+  <p>
+    W sprawach dotyczących aplikacji lub prywatności możesz skontaktować się bezpośrednio pod adresem: <a href="mailto:indigoswiftstudio@gmail.com">indigoswiftstudio@gmail.com</a> lub poprzez formularz kontaktowy dostępny w aplikacji (<em>Więcej → O aplikacji</em>).
+  </p>
+</body>
+</html>
